@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Attach to chat",
+    "fr": "Attacher au chat"
+  },
+  "description": {
+    "en": "Context-menu actions that attach a file, a folder’s files, or an editor tab’s file to the chat draft.",
+    "fr": "Actions du menu contextuel qui attachent un fichier, les fichiers d’un dossier, ou le fichier d’un onglet au brouillon du chat."
+  },
+  "plugins": [
+    {
+      "name": "@arlesagbatou/attach-to-chat",
+      "title": {
+        "en": "Attach to chat",
+        "fr": "Attacher au chat"
+      },
+      "description": {
+        "en": "Right-click a file, folder, or file tab to attach it to the composer draft.",
+        "fr": "Clic droit sur un fichier, un dossier ou un onglet de fichier pour l’attacher au brouillon du composeur."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkF0dGFjaCB0byBjaGF0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWMtYmciIHgxPSI4IiB5MT0iOCIgeDI9IjU2IiB5Mj0iNTYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2Y3ZGZiIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdiNGRmZiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9InVybCgjYWMtYmcpIi8+CiAgPHBhdGggZD0iTTQyLjUgMjkuNSAyOC45IDQzLjFhOC41IDguNSAwIDAgMS0xMi0xMmwxMy42LTEzLjZhNS43NSA1Ljc1IDAgMCAxIDguMSA4LjFMMjUgMzkuMmEzLjI1IDMuMjUgMCAwIDEtNC42LTQuNmwxMS41LTExLjUiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "arlesagbatou",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1794493812,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
