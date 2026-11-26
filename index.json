@@ -23,6 +23,13 @@
       "author": "arlesagbatou",
       "versions": [
         {
+          "version": "1.7.0",
+          "publishTimestamp": 1795706043,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
           "version": "1.6.1",
           "publishTimestamp": 1795699010,
           "source": {
